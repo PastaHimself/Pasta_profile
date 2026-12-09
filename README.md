@@ -1,19 +1,19 @@
 # Pasta’s portfolio
 
-A static portfolio for my Minecraft Bedrock addons, scripts, and visual packs. Built with HTML, CSS, and a small inline script. No build step required.
+A static field guide to my Minecraft Bedrock add-ons, scripts, and visual packs. No build step or external runtime dependencies.
 
-## Preview locally
+## Preview
 
-```sh
-python3 -m http.server 8000
-```
+Run `python3 -m http.server 8000` from the repository root and open http://localhost:8000. Links and assets use relative paths so the same files work under the GitHub Pages project subdirectory.
 
-Open http://localhost:8000. GitHub Pages publishes the site when changes merge into `main`.
+## Update
 
-## Update the content
+- Edit the featured work, archive, links and visible Discord handle in `index.html`. Copying the handle is an optional enhancement; it can also be selected manually.
+- The hero defaults to the sunset capture. Its scene choices are in `field-guide.js`; keep the first image, caption and alt text in sync with the HTML fallback.
+- Layout, type and color live in `styles.css`. The project listings and primary links remain usable without JavaScript.
 
-Project entries live in `index.html`. Each `.project-card` has a category (`visual`, `system`, or `horror`), artwork from `assets/`, a description, and a CurseForge link. Keep artwork square so the full image stays visible.
+## Project photography
 
-The Discord username lives in the contact dialog. Update the displayed handle and `discordUsername` together if the handle changes. Colors, type, spacing, and responsive layouts live in `styles.css`.
+The optimized WebP files in `assets/field-guide/` come from the public galleries for [Pasta Shader](https://www.curseforge.com/minecraft-bedrock/texture-packs/pasta-shader/gallery), [Some.sunny.day](https://www.curseforge.com/minecraft-bedrock/addons/some-sunny-day/gallery) and [EasyChestShop](https://www.curseforge.com/minecraft-bedrock/scripts/easychestshop/gallery). Sunset, daylight and underwater are alternate shader views, not a vanilla/on-off comparison.
 
-The frontend-design and no-ai-slop skills are installed in `.agents/skills/`; their sources are recorded in `skills-lock.json`.
+The existing design skills are in `.agents/skills/`; their sources are recorded in `skills-lock.json`.
