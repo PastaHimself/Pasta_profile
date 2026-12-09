@@ -166,4 +166,3 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   .wrap{width:calc(100% - 24px)}
 }
 @media(prefers-reduced-motion:no-preference){a,button{transition:background-color .15s,color .15s}}
-
