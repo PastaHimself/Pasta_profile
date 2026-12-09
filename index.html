@@ -1,752 +1,95 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="I'm Pasta, a Minecraft Bedrock creator. Explore my addons, server scripts, shaders, and custom models, or get in touch about a project."
-    />
-    <meta name="theme-color" content="#f7f9fc" />
-    <title>Pasta | Minecraft Bedrock creator</title>
-    <link rel="icon" href="assets/pasta-avatar.jpeg" type="image/jpeg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header shell">
-      <nav class="nav" aria-label="Main navigation">
-        <a class="brand" href="#home" aria-label="Pasta home"
-          ><img
-            src="assets/pasta-avatar.jpeg"
-            width="36"
-            height="36"
-            alt=""
-          />Pasta<span class="brand-note">Independent creator</span></a
-        >
-        <div class="nav-links">
-          <a href="#work">Work</a><a href="#about">About</a
-          ><a href="#contact">Contact</a>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pasta’s field guide to Minecraft Bedrock: shaders, strange survival addons, and tools for multiplayer worlds.">
+  <meta name="theme-color" content="#f5f2e9">
+  <title>Pasta — A Bedrock field guide</title>
+  <link rel="icon" href="assets/pasta-avatar.jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="field-guide.js" defer></script>
+</head>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast wrap">
+    <a class="brand" href="#home" aria-label="Pasta home"><img src="assets/pasta-avatar.jpeg" alt="" width="34" height="34"><b>Pasta<span>.</span></b></a>
+    <span class="edition micro">Independent creator<br>Minecraft Bedrock</span>
+    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a class="contact-link" href="#contact">Contact <span aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2 10l8-8M3 2h7v7"/></svg></span></a></nav>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <section class="intro" aria-labelledby="headline">
+        <div>
+          <p class="eyebrow"><span aria-hidden="true" class="notch"></span> A Bedrock field guide</p>
+          <h1 id="headline">A little different.<br><em>Still Minecraft.</em></h1>
         </div>
-        <a
-          class="nav-github"
-          href="https://github.com/PastaHimself"
-          target="_blank"
-          rel="noreferrer"
-          >GitHub
-          <span aria-hidden="true"
-            ><svg
-              class="external-icon"
-              viewBox="0 0 20 20"
-              fill="none"
-              aria-hidden="true"
-            >
-              <path
-                d="M5 15 15 5M5 5h10v10"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              /></svg></span
-        ></a>
-      </nav>
-    </header>
-    <main id="main">
-      <section class="hero shell" id="home" aria-labelledby="hero-title">
-        <div class="hero-heading">
-          <p class="hero-kicker">Minecraft Bedrock creator</p>
-          <h1 id="hero-title">A little different.<br />Still Minecraft.</h1>
-        </div>
-        <div class="hero-intro">
-          <p>
-            I’m Pasta. I build Bedrock addons, server scripts, and shaders. Some
-            make multiplayer easier. Others make survival a little stranger.
-          </p>
-          <a class="button button-primary" href="#work"
-            >Explore my work <span aria-hidden="true">↓</span></a
-          >
+        <div class="intro-copy">
+          <p>I’m Pasta. I build shaders, server tools, and survival addons for Minecraft Bedrock. Some make a world easier to live in. Others make it feel a little off.</p>
+          <a class="text-link" href="#work">Explore the field guide <span aria-hidden="true">↓</span></a>
         </div>
       </section>
-      <section
-        class="work-section shell"
-        id="work"
-        aria-labelledby="work-title"
-      >
-        <div class="section-heading">
-          <div>
-            <h2 id="work-title">Selected work</h2>
-            <p>Addons and packs you can play today.</p>
-          </div>
-          <a
-            class="text-link"
-            href="https://www.curseforge.com/members/pastahimself/projects"
-            target="_blank"
-            rel="noreferrer"
-            >All releases on CurseForge
-            <span aria-hidden="true"
-              ><svg
-                class="external-icon"
-                viewBox="0 0 20 20"
-                fill="none"
-                aria-hidden="true"
-              >
-                <path
-                  d="M5 15 15 5M5 5h10v10"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                /></svg></span
-          ></a>
+      <section class="feature" id="work" aria-labelledby="shader-title">
+        <div class="plate-bar"><span class="micro"><i aria-hidden="true"></i> Field plate 01</span><span class="micro">Visuals <span aria-hidden="true">/</span> Shader pack</span></div>
+        <figure class="frame">
+          <img id="scene-image" class="scene-image" src="assets/field-guide/overlook-sunset.webp" width="1560" height="708" fetchpriority="high" alt="The setting sun lights the horizon beyond a forested Bedrock hillside under long block clouds.">
+          <figcaption class="frame-foot">
+            <div class="capture"><span class="micro">In-game capture</span><strong aria-live="polite" id="scene-caption">01 / Sunset overlook</strong></div>
+            <div class="scenes" role="group" aria-label="Choose a Pasta Shaders scene" hidden>
+              <button type="button" aria-pressed="true" data-view="sunset">Sunset</button>
+              <button type="button" aria-pressed="false" data-view="daylight">Daylight</button>
+              <button type="button" aria-pressed="false" data-view="kelp">Underwater</button>
+            </div>
+          </figcaption>
+        </figure>
+        <div class="feature-copy"><div><p class="eyebrow">01 <span>/</span> Atmosphere</p><h2 id="shader-title">Pasta Shaders</h2></div>
+          <div><p>A different light over the same blocky world. Follow the glow at sundown or dive below the surface.</p><a class="text-link" href="https://www.curseforge.com/minecraft-bedrock/texture-packs/pasta-shader">Get the shader pack <span aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2 10l8-8M3 2h7v7"/></svg></span></a></div>
         </div>
-        <div class="filter-group" role="group" aria-label="Filter projects">
-          <button
-            class="filter-button"
-            type="button"
-            data-filter="all"
-            aria-pressed="true"
-          >
-            All projects
-          </button>
-          <button
-            class="filter-button"
-            type="button"
-            data-filter="visual"
-            aria-pressed="false"
-          >
-            Visuals
-          </button>
-          <button
-            class="filter-button"
-            type="button"
-            data-filter="system"
-            aria-pressed="false"
-          >
-            Server systems
-          </button>
-          <button
-            class="filter-button"
-            type="button"
-            data-filter="horror"
-            aria-pressed="false"
-          >
-            Horror
-          </button>
-        </div>
-        <div class="project-grid" id="projectGrid">
-          <article class="project-card featured" data-category="visual">
-            <a
-              class="project-image visual"
-              href="https://www.curseforge.com/minecraft-bedrock/texture-packs/pasta-shader"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="View Pasta Shaders on CurseForge"
-              ><img
-                src="assets/pasta-shaders.png"
-                alt="Pasta Shaders project artwork"
-                width="256"
-                height="256"
-                fetchpriority="high"
-            /></a>
-            <div class="project-copy">
-              <p class="project-kind">Shader pack</p>
-              <h3>
-                <a
-                  href="https://www.curseforge.com/minecraft-bedrock/texture-packs/pasta-shader"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Pasta Shaders</a
-                >
-              </h3>
-              <p>
-                Warmer lighting and atmosphere for everyday survival. Built to
-                change the mood without losing sight of the world.
-              </p>
-              <a
-                class="project-link"
-                href="https://www.curseforge.com/minecraft-bedrock/texture-packs/pasta-shader"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="View Pasta Shaders on CurseForge"
-                >View on CurseForge
-                <span aria-hidden="true"
-                  ><svg
-                    class="external-icon"
-                    viewBox="0 0 20 20"
-                    fill="none"
-                    aria-hidden="true"
-                  >
-                    <path
-                      d="M5 15 15 5M5 5h10v10"
-                      stroke="currentColor"
-                      stroke-width="1.6"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    /></svg></span
-              ></a>
-            </div>
+      </section>
+      <section class="notes" aria-labelledby="notes-title">
+        <div class="section-rule"><p class="eyebrow">Selected work</p><span class="micro">Field notes 02–03</span></div>
+        <h2 class="section-title" id="notes-title">Two ways to change survival.</h2>
+        <div class="notes-grid">
+          <article class="note strange">
+            <div class="note-top micro"><span>02 / Encounter</span><span>Horror addon</span></div>
+            <h3>Some.sunny.day</h3>
+            <p>A familiar patch of grass. Something you think you recognize. This slow-burn addon plays with what a survival player expects to see.</p>
+            <figure class="observation">
+              <img src="assets/field-guide/fake-creeper.webp" alt="A dark creeper shape stands beyond tall grass on a sunlit slope." width="347" height="312" loading="lazy">
+              <figcaption><span class="micro">Gallery observation</span><strong>“Fake creeper”</strong><span>Look past the grass.</span></figcaption>
+            </figure>
+            <a class="text-link" href="https://www.curseforge.com/minecraft-bedrock/addons/some-sunny-day">Explore the horror addon <span aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2 10l8-8M3 2h7v7"/></svg></span></a>
           </article>
-          <article class="project-card" data-category="horror">
-            <a
-              class="project-image horror"
-              href="https://www.curseforge.com/minecraft-bedrock/addons/some-sunny-day"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="View Some.sunny.day on CurseForge"
-              ><img
-                src="assets/some-sunny-day.jpg"
-                alt="Some.sunny.day project artwork"
-                width="256"
-                height="256"
-                loading="lazy"
-            /></a>
-            <div class="project-copy">
-              <p class="project-kind">Horror addon</p>
-              <h3>
-                <a
-                  href="https://www.curseforge.com/minecraft-bedrock/addons/some-sunny-day"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Some.sunny.day</a
-                >
-              </h3>
-              <p>
-                A slow-burn horror addon that makes normal survival feel
-                slightly off. My most downloaded release.
-              </p>
-              <a
-                class="project-link"
-                href="https://www.curseforge.com/minecraft-bedrock/addons/some-sunny-day"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="View Some.sunny.day on CurseForge"
-                >View on CurseForge
-                <span aria-hidden="true"
-                  ><svg
-                    class="external-icon"
-                    viewBox="0 0 20 20"
-                    fill="none"
-                    aria-hidden="true"
-                  >
-                    <path
-                      d="M5 15 15 5M5 5h10v10"
-                      stroke="currentColor"
-                      stroke-width="1.6"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    /></svg></span
-              ></a>
-            </div>
-          </article>
-          <article class="project-card" data-category="system">
-            <a
-              class="project-image system"
-              href="https://www.curseforge.com/minecraft-bedrock/scripts/easychestshop"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="View EasyChestShop on CurseForge"
-              ><img
-                src="assets/easychestshop.png"
-                alt="EasyChestShop project artwork"
-                width="256"
-                height="256"
-                loading="lazy"
-            /></a>
-            <div class="project-copy">
-              <p class="project-kind">Server script</p>
-              <h3>
-                <a
-                  href="https://www.curseforge.com/minecraft-bedrock/scripts/easychestshop"
-                  target="_blank"
-                  rel="noreferrer"
-                  >EasyChestShop</a
-                >
-              </h3>
-              <p>
-                Player-run chest shops for multiplayer servers. Set up a shop
-                and trade items without a long list of commands.
-              </p>
-              <a
-                class="project-link"
-                href="https://www.curseforge.com/minecraft-bedrock/scripts/easychestshop"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="View EasyChestShop on CurseForge"
-                >View on CurseForge
-                <span aria-hidden="true"
-                  ><svg
-                    class="external-icon"
-                    viewBox="0 0 20 20"
-                    fill="none"
-                    aria-hidden="true"
-                  >
-                    <path
-                      d="M5 15 15 5M5 5h10v10"
-                      stroke="currentColor"
-                      stroke-width="1.6"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    /></svg></span
-              ></a>
-            </div>
-          </article>
-          <article class="project-card" data-category="system">
-            <a
-              class="project-image system"
-              href="https://www.curseforge.com/minecraft-bedrock/addons/elitefaction"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="View EliteFaction on CurseForge"
-              ><img
-                src="assets/elitefaction.png"
-                alt="EliteFaction project artwork"
-                width="256"
-                height="256"
-                loading="lazy"
-            /></a>
-            <div class="project-copy">
-              <p class="project-kind">Multiplayer addon</p>
-              <h3>
-                <a
-                  href="https://www.curseforge.com/minecraft-bedrock/addons/elitefaction"
-                  target="_blank"
-                  rel="noreferrer"
-                  >EliteFaction</a
-                >
-              </h3>
-              <p>
-                Factions for Bedrock realms and servers, with chunk claims,
-                diplomacy, progression, and moderation in one pack.
-              </p>
-              <a
-                class="project-link"
-                href="https://www.curseforge.com/minecraft-bedrock/addons/elitefaction"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="View EliteFaction on CurseForge"
-                >View on CurseForge
-                <span aria-hidden="true"
-                  ><svg
-                    class="external-icon"
-                    viewBox="0 0 20 20"
-                    fill="none"
-                    aria-hidden="true"
-                  >
-                    <path
-                      d="M5 15 15 5M5 5h10v10"
-                      stroke="currentColor"
-                      stroke-width="1.6"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    /></svg></span
-              ></a>
-            </div>
-          </article>
-          <article class="project-card" data-category="system">
-            <a
-              class="project-image system"
-              href="https://www.curseforge.com/minecraft-bedrock/scripts/jobsplus"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="View Jobs+ on CurseForge"
-              ><img
-                src="assets/jobsplus.png"
-                alt="Jobs+ project artwork"
-                width="256"
-                height="256"
-                loading="lazy"
-            /></a>
-            <div class="project-copy">
-              <p class="project-kind">Progression script</p>
-              <h3>
-                <a
-                  href="https://www.curseforge.com/minecraft-bedrock/scripts/jobsplus"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Jobs+</a
-                >
-              </h3>
-              <p>
-                Jobs and income progression for server players, with clear roles
-                and straightforward menus.
-              </p>
-              <a
-                class="project-link"
-                href="https://www.curseforge.com/minecraft-bedrock/scripts/jobsplus"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="View Jobs+ on CurseForge"
-                >View on CurseForge
-                <span aria-hidden="true"
-                  ><svg
-                    class="external-icon"
-                    viewBox="0 0 20 20"
-                    fill="none"
-                    aria-hidden="true"
-                  >
-                    <path
-                      d="M5 15 15 5M5 5h10v10"
-                      stroke="currentColor"
-                      stroke-width="1.6"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    /></svg></span
-              ></a>
-            </div>
-          </article>
-          <article class="project-card" data-category="horror">
-            <a
-              class="project-image horror"
-              href="https://www.curseforge.com/minecraft-bedrock/addons/paradise-exe"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="View Paradise.exe on CurseForge"
-              ><img
-                src="assets/paradise.png"
-                alt="Paradise.exe project artwork"
-                width="256"
-                height="256"
-                loading="lazy"
-            /></a>
-            <div class="project-copy">
-              <p class="project-kind">Horror addon</p>
-              <h3>
-                <a
-                  href="https://www.curseforge.com/minecraft-bedrock/addons/paradise-exe"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Paradise.exe</a
-                >
-              </h3>
-              <p>
-                An unpredictable take on survival Minecraft where the world
-                doesn’t play by normal rules.
-              </p>
-              <a
-                class="project-link"
-                href="https://www.curseforge.com/minecraft-bedrock/addons/paradise-exe"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="View Paradise.exe on CurseForge"
-                >View on CurseForge
-                <span aria-hidden="true"
-                  ><svg
-                    class="external-icon"
-                    viewBox="0 0 20 20"
-                    fill="none"
-                    aria-hidden="true"
-                  >
-                    <path
-                      d="M5 15 15 5M5 5h10v10"
-                      stroke="currentColor"
-                      stroke-width="1.6"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    /></svg></span
-              ></a>
-            </div>
-          </article>
-          <article class="project-card" data-category="visual">
-            <a
-              class="project-image visual"
-              href="https://www.curseforge.com/minecraft-bedrock/texture-packs/vhs-filter"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="View VHS Filter on CurseForge"
-              ><img
-                src="assets/vhs-filter.jpg"
-                alt="VHS Filter project artwork"
-                width="256"
-                height="256"
-                loading="lazy"
-            /></a>
-            <div class="project-copy">
-              <p class="project-kind">Visual pack</p>
-              <h3>
-                <a
-                  href="https://www.curseforge.com/minecraft-bedrock/texture-packs/vhs-filter"
-                  target="_blank"
-                  rel="noreferrer"
-                  >VHS Filter</a
-                >
-              </h3>
-              <p>
-                An analog tape overlay for horror packs and found-footage
-                worlds. Rough edges included.
-              </p>
-              <a
-                class="project-link"
-                href="https://www.curseforge.com/minecraft-bedrock/texture-packs/vhs-filter"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="View VHS Filter on CurseForge"
-                >View on CurseForge
-                <span aria-hidden="true"
-                  ><svg
-                    class="external-icon"
-                    viewBox="0 0 20 20"
-                    fill="none"
-                    aria-hidden="true"
-                  >
-                    <path
-                      d="M5 15 15 5M5 5h10v10"
-                      stroke="currentColor"
-                      stroke-width="1.6"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    /></svg></span
-              ></a>
-            </div>
+          <article class="note system">
+            <div class="note-top micro"><span>03 / Mechanic</span><span>Server script</span></div>
+            <h3>EasyChestShop</h3>
+            <p>Turn a chest into a player-run shop. The stock and price sit right above it, so a buyer can see the deal before opening a menu.</p>
+            <figure class="shop-view">
+              <img src="assets/field-guide/chest-shop.webp" alt="A chest in a grassy field displays its item, price and stock above the lid." width="900" height="571" loading="lazy">
+              <figcaption class="micro">In-game shop <span aria-hidden="true">/</span> Bedrock multiplayer</figcaption>
+            </figure>
+            <a class="text-link" href="https://www.curseforge.com/minecraft-bedrock/scripts/easychestshop">See how the shop works <span aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2 10l8-8M3 2h7v7"/></svg></span></a>
           </article>
         </div>
       </section>
-      <section
-        class="about-section shell"
-        id="about"
-        aria-labelledby="about-title"
-      >
-        <div class="about-intro">
-          <img
-            src="assets/pasta-avatar.jpeg"
-            width="64"
-            height="64"
-            alt="Pasta's pixel art avatar"
-          />
-          <h2 id="about-title">The person<br />behind the packs.</h2>
-          <p>
-            Most of what I make starts as a small “what if” idea. I write the
-            logic, build the models in Blockbench, and work on the visuals until
-            the pack feels good to play.
-          </p>
-          <p>
-            If a menu is annoying to use or a mechanic lags a realm, I rework
-            it.
-          </p>
-        </div>
-        <div class="capabilities">
-          <article>
-            <h3>Gameplay & server systems</h3>
-            <p>
-              Custom mob behaviors, economy systems, and multiplayer utilities
-              with the Bedrock Script API.
-            </p>
-          </article>
-          <article>
-            <h3>Art & interfaces</h3>
-            <p>
-              Blockbench models, animations, and pixel textures. Custom HUDs,
-              JSON UI menus, and shaders.
-            </p>
-          </article>
-          <article>
-            <h3>Testing & release</h3>
-            <p>
-              Survival and multiplayer playtesting, performance fixes, and
-              ready-to-install <code>.mcaddon</code> and
-              <code>.mcpack</code> files.
-            </p>
-          </article>
-        </div>
+      <section class="archive" aria-labelledby="archive-title">
+        <div class="section-rule"><p class="eyebrow">Release index</p><span class="micro">04–07</span></div>
+        <div class="archive-head"><h2 class="section-title" id="archive-title">More from the field.</h2><a class="text-link" href="https://www.curseforge.com/members/pastahimself/projects">All releases <span aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2 10l8-8M3 2h7v7"/></svg></span></a></div>
+        <ul class="release-list">
+          <li><a href="https://www.curseforge.com/minecraft-bedrock/addons/elitefaction"><span class="micro idx">04</span><img src="assets/elitefaction.png" width="48" height="48" alt="" loading="lazy"><div><strong>EliteFaction</strong><small>Faction claims, diplomacy, and progression.</small></div><span class="tag">Multiplayer</span><span aria-hidden="true" class="arr"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2 10l8-8M3 2h7v7"/></svg></span></a></li>
+          <li><a href="https://www.curseforge.com/minecraft-bedrock/scripts/jobsplus"><span class="micro idx">05</span><img src="assets/jobsplus.png" width="48" height="48" alt="" loading="lazy"><div><strong>Jobs+</strong><small>Give server players a way to earn through jobs.</small></div><span class="tag">Server script</span><span aria-hidden="true" class="arr"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2 10l8-8M3 2h7v7"/></svg></span></a></li>
+          <li><a href="https://www.curseforge.com/minecraft-bedrock/addons/paradise-exe"><span class="micro idx">06</span><img src="assets/paradise.png" width="48" height="48" alt="" loading="lazy"><div><strong>Paradise.exe</strong><small>A survival world that stops playing by the rules.</small></div><span class="tag">Horror addon</span><span aria-hidden="true" class="arr"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2 10l8-8M3 2h7v7"/></svg></span></a></li>
+          <li><a href="https://www.curseforge.com/minecraft-bedrock/texture-packs/vhs-filter"><span class="micro idx">07</span><img src="assets/vhs-filter.jpg" width="48" height="48" alt="" loading="lazy"><div><strong>VHS Filter</strong><small>An analog tape overlay for found-footage worlds.</small></div><span class="tag">Visual pack</span><span aria-hidden="true" class="arr"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2 10l8-8M3 2h7v7"/></svg></span></a></li>
+        </ul>
       </section>
-      <section
-        class="contact-section shell"
-        id="contact"
-        aria-labelledby="contact-title"
-      >
-        <div class="contact-panel">
-          <div>
-            <h2 id="contact-title">Let’s build something.</h2>
-            <p>
-              Need custom Bedrock work for your server, or want to collaborate
-              on an addon? Tell me what you have in mind.
-            </p>
-          </div>
-          <button class="button button-primary contact-trigger" type="button">
-            Contact me on Discord
-            <span aria-hidden="true"
-              ><svg
-                class="external-icon"
-                viewBox="0 0 20 20"
-                fill="none"
-                aria-hidden="true"
-              >
-                <path
-                  d="M5 15 15 5M5 5h10v10"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                /></svg
-            ></span>
-          </button>
-        </div>
-      </section>
-    </main>
-    <footer class="footer shell">
-      <span>© 2026 Pasta</span>
-      <div>
-        <a
-          href="https://github.com/PastaHimself"
-          target="_blank"
-          rel="noreferrer"
-          >GitHub</a
-        ><a
-          href="https://www.curseforge.com/members/pastahimself/projects"
-          target="_blank"
-          rel="noreferrer"
-          >CurseForge</a
-        ><a href="#home">Back to top ↑</a>
+    </div>
+    <section class="colophon" id="about" aria-labelledby="about-title">
+      <div class="wrap closing-grid">
+        <div><p class="eyebrow"><span class="notch" aria-hidden="true"></span> Behind the packs</p><h2 class="section-title" id="about-title">Made by Pasta.</h2><p>I write the Bedrock Script API logic, build models in Blockbench, and test my packs in survival and multiplayer. If a menu gets in the way or a mechanic slows a realm down, I go back and rework it.</p><a class="text-link" href="https://github.com/PastaHimself">Browse my GitHub <span aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2 10l8-8M3 2h7v7"/></svg></span></a></div>
+        <div class="contact" id="contact"><p class="eyebrow">Contact / Discord</p><h2>Have a world in mind?</h2><p>For custom Bedrock work or a collaboration, find me on Discord.</p><div class="handle"><code id="discord-username">pastabreaker007</code><button id="copy-handle" type="button" hidden>Copy username</button></div><p class="status" id="copy-status" role="status"></p></div>
       </div>
-    </footer>
-    <dialog
-      class="contact-dialog"
-      id="contactDialog"
-      aria-labelledby="contactDialogTitle"
-      aria-describedby="contact-help"
-    >
-      <div class="dialog-inner">
-        <div class="dialog-head">
-          <h2 id="contactDialogTitle">Find me on Discord</h2>
-          <button
-            class="dialog-close"
-            type="button"
-            aria-label="Close contact card"
-          >
-            ×
-          </button>
-        </div>
-        <div class="discord-profile">
-          <img src="assets/pasta-avatar.jpeg" width="64" height="64" alt="" />
-          <div>
-            <h3>Pasta_BreakerX</h3>
-            <p>@pastabreaker007</p>
-          </div>
-        </div>
-        <p id="contact-help">
-          Copy my username and add me on Discord. That’s where I reply fastest.
-        </p>
-        <div class="copy-row">
-          <code id="discordUsername">pastabreaker007</code
-          ><button class="copy-button" type="button">Copy username</button>
-        </div>
-        <p
-          class="copy-feedback"
-          id="toast"
-          role="status"
-          aria-live="polite"
-        ></p>
-      </div>
-    </dialog>
-    <script>
-      (() => {
-        const dialog = document.getElementById("contactDialog");
-        const contactTriggers = document.querySelectorAll(".contact-trigger");
-        const closeButton = dialog.querySelector(".dialog-close");
-        const copyButton = dialog.querySelector(".copy-button");
-        const username = document.getElementById("discordUsername");
-        const toast = document.getElementById("toast");
-
-        const openContact = () => {
-          if (typeof dialog.showModal === "function") {
-            dialog.showModal();
-            closeButton.focus();
-          }
-        };
-
-        const closeContact = () => {
-          if (dialog.open) dialog.close();
-        };
-
-        contactTriggers.forEach((button) =>
-          button.addEventListener("click", openContact),
-        );
-        closeButton.addEventListener("click", closeContact);
-
-        dialog.addEventListener("click", (event) => {
-          const rect = dialog.getBoundingClientRect();
-          const inside =
-            event.clientX >= rect.left &&
-            event.clientX <= rect.right &&
-            event.clientY >= rect.top &&
-            event.clientY <= rect.bottom;
-          if (!inside) closeContact();
-        });
-
-        const fallbackCopy = (text) => {
-          const area = document.createElement("textarea");
-          area.value = text;
-          area.setAttribute("readonly", "");
-          area.style.position = "fixed";
-          area.style.opacity = "0";
-          dialog.appendChild(area);
-          area.select();
-          try {
-            return document.execCommand("copy");
-          } catch {
-            return false;
-          } finally {
-            area.remove();
-            copyButton.focus();
-          }
-        };
-
-        const showToast = (message) => {
-          toast.textContent = message;
-        };
-
-        copyButton.addEventListener("click", async () => {
-          const text = username.textContent.trim();
-          let copied = false;
-
-          try {
-            if (navigator.clipboard && window.isSecureContext) {
-              await navigator.clipboard.writeText(text);
-              copied = true;
-            } else {
-              copied = fallbackCopy(text);
-            }
-          } catch {
-            copied = fallbackCopy(text);
-          }
-
-          if (copied) {
-            copyButton.textContent = "Copied";
-            showToast(`Copied ${text}`);
-            window.setTimeout(() => {
-              copyButton.textContent = "Copy username";
-            }, 1800);
-          } else {
-            showToast("Copy failed. Select the username manually.");
-          }
-        });
-
-        const filterButtons = Array.from(
-          document.querySelectorAll(".filter-button"),
-        );
-        const projectCards = Array.from(
-          document.querySelectorAll(".project-card"),
-        );
-
-        filterButtons.forEach((button) => {
-          button.addEventListener("click", () => {
-            const filter = button.dataset.filter;
-            filterButtons.forEach((item) =>
-              item.setAttribute("aria-pressed", String(item === button)),
-            );
-            projectCards.forEach((card) => {
-              const visible =
-                filter === "all" || card.dataset.category === filter;
-              card.classList.toggle("is-hidden", !visible);
-            });
-          });
-        });
-      })();
-    </script>
-  </body>
+    </section>
+  </main>
+  <footer class="wrap"><span>© 2026 Pasta</span><a href="#home">Back to top ↑</a></footer>
+</body>
 </html>
