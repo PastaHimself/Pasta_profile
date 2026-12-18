@@ -40,6 +40,10 @@ h1 em{font-family:var(--serif);font-weight:normal;letter-spacing:-.075em}
 .plate-bar .micro:last-child,.section-rule .micro{color:var(--muted)}
 .frame{background:var(--night);color:#f7f8e9;overflow:hidden}
 .scene-image{width:100%;aspect-ratio:2.2;object-fit:cover}
+video{display:block;max-width:100%;height:auto}
+.video-note{margin-top:clamp(32px,5vw,71px)}
+.video-frame video{width:100%;aspect-ratio:16/9;object-fit:contain;background:#000}
+.video-frame video:focus-visible{outline:3px solid #bc480e;outline-offset:-3px}
 .frame-foot{padding:10px clamp(14px,2.1vw,28px);gap:10px;flex-wrap:wrap}
 .capture{display:flex;align-items:center;gap:14px}
 .capture .micro{color:#b4c29d;letter-spacing:.065em;font-size:.63rem}

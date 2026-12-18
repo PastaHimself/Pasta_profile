@@ -10,6 +10,7 @@ Run `python3 -m http.server 8000` from the repository root and open http://local
 
 - Edit the featured work, archive, links and visible Discord handle in `index.html`. Copying the handle is an optional enhancement; it can also be selected manually.
 - The hero defaults to the sunset capture. Its scene choices are in `field-guide.js`; keep the first image, caption and alt text in sync with the HTML fallback.
+- The video field note uses `video1.mp4` at the repository root. Replace the file and keep its caption, description and duration in `index.html` in sync. Playback uses native controls and does not require JavaScript.
 - Layout, type and color live in `styles.css`. The project listings and primary links remain usable without JavaScript.
 
 ## Project photography
