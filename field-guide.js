@@ -1,9 +1,9 @@
 /* Progressive enhancement only: all releases and contact details work without JS. */
 (() => {
   const views = {
-    sunset: { file: "overlook-sunset.webp", caption: "01 / Sunset overlook", alt: "The setting sun lights the horizon beyond a forested Bedrock hillside under long block clouds." },
-    daylight: { file: "overlook-daylight.webp", caption: "02 / Daylight overlook", alt: "Bright daylight falls across a steep green hillside above a forested river valley." },
-    kelp: { file: "kelp-forest.webp", caption: "03 / Kelp forest", alt: "Sunlight filters through blue water onto tall waving stalks of kelp." }
+    sunset: { file: "overlook-sunset.webp", caption: "Sunset overlook", alt: "The setting sun lights the horizon beyond a forested Bedrock hillside under long block clouds." },
+    daylight: { file: "overlook-daylight.webp", caption: "Daylight overlook", alt: "Bright daylight falls across a steep green hillside above a forested river valley." },
+    kelp: { file: "kelp-forest.webp", caption: "Kelp forest", alt: "Sunlight filters through blue water onto tall waving stalks of kelp." }
   };
   const chooser = document.querySelector(".scenes");
   const controls = Array.from(chooser.querySelectorAll("button"));
